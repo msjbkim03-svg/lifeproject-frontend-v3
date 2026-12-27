@@ -1,16 +1,22 @@
-# React + Vite
+# 환승인생 v3 웹 화면 (개인 고도화)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+로그인 토큰을 Access 토큰과 Refresh 토큰으로 나누면서 화면 쪽을 함께 고친 저장소입니다. 서버 설명은 [lifeproject-backend-v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3)에 있습니다.
 
-Currently, two official plugins are available:
+- **서비스**: https://www.nextlife.now
+- **기술**: React 19, Vite, Axios, STOMP
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 바꾼 것
 
-## React Compiler
+| 부분 | 내용 | 코드 |
+|---|---|---|
+| 토큰 재발급 | 서버가 401을 주면 토큰을 새로 받아 원래 요청을 한 번만 다시 보냄 | `src/api/api.js` |
+| 동시 요청 | 여러 요청이 한꺼번에 만료돼도 재발급은 한 번만 | `src/api/api.js` |
+| 탭 여러 개 | Web Locks API로 탭끼리 차례를 지켜 같은 쿠키를 두 번 쓰지 않음 | `src/api/api.js` |
+| 채팅 | 연결하기 전에 만료된 토큰을 새로 받음 | `src/pages/chat/useChat.js` |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 실행 방법
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev      # http://localhost:5173
+```
