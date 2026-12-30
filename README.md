@@ -2,7 +2,7 @@
 
 로그인 토큰을 Access 토큰과 Refresh 토큰으로 나누면서 화면 쪽을 함께 고친 저장소입니다. 서버 설명은 [lifeproject-backend-v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3)에 있습니다. 환승인생은 게임 '80억분의 1'에서 영감을 받아 만든 팀 프로젝트입니다.
 
-- **서비스**: https://www.nextlife.now
+- **배포 주소**: https://www.nextlife.now
 - **기술**: React 19, Vite, Axios, STOMP
 
 ## 바꾼 것
