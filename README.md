@@ -5,6 +5,8 @@
 - **배포 주소**: https://www.nextlife.now
 - **기술**: React 19, Vite, Axios, STOMP
 
+> **커밋 작성자 안내**: 팀 코드(2026.12.03까지)에 제 작업 커밋 `1be7819`(2026.12.11)를 더한 저장소입니다. 이 저장소의 `김민승` 커밋은 2차 저장소의 `재영` 커밋과 같은 작업입니다.
+
 ## 바꾼 것
 
 | 부분 | 내용 | 코드 |
@@ -20,3 +22,5 @@
 npm install
 npm run dev      # http://localhost:5173
 ```
+
+로컬 서버를 쓰려면 `.env.development.local`에 `VITE_API_URL=http://localhost:8080`을 적습니다.
